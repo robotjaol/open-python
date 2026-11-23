@@ -218,4 +218,4 @@ Bundled datasets come from installed packages. Telco churn is downloaded and che
 
 ## Contributing, security, citation
 
-[CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Cite with [CITATION.cff](CITATION.cff). Licensed under [MIT](LICENSE).
+[CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Cite with [CITATION.cff](CITATION.cff). Licensed under [MIT](LICENSE). Robotjaol
